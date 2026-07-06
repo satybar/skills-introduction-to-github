@@ -1,0 +1,33 @@
+I have git repository where all codes are deposited and my teammates continuously update the github repositories. I use sourcetree, and I have some old files sitting in my local folders, they are probably many versions behind. I was tasked to update some code and send a pull request. How do I accomplish that?
+	
+	To update your outdated local files, make your changes, and send a pull request using Sourcetree, follow this step-by-step workflow:
+	Step 1: Update Your Local Code safely Before writing new code, you must get the latest version from GitHub to avoid conflicts.
+	> Open your repository in Sourcetree. 
+	> Double-click your main development branch (usually named main, master, or develop) 
+	> under Branches on the left panel to switch to it.Click the Pull button at the top toolbar, then click OK. 
+	Your local files are now updated to the latest version.
+	
+	Step 2: Create a Feature Branch. Never write code directly on the main branch. Creating a new branch keeps your work isolated.Click the Branch button at the top toolbar.
+	> In the New Branch field, type a short descriptive name (e.g., fix-login-bug or update-config) 
+	> Click Create Branch. Sourcetree will automatically switch you to this new branch.
+	
+	Step 3: Edit Your Code and Commit Changes. Now you can safely open your local project folder and modify the files as tasked. 
+	
+	Make your code changes in your preferred code editor and save the files. 
+	> Go back to Sourcetree and click on File Status in the left sidebar. 
+	> You will see your changed files in the "Unstaged files" area.Click Stage All (or check individual files) to move them to the "Staged files" section.
+	> Type a clear description of what you changed in the Commit message text box at the bottom.Click the Commit button in the bottom-right corner.
+	
+	Step 4: Push Your Branch to GitHubYour changes are currently only on your computer. You need to send your new branch up to GitHub.
+	> Click the Push button at the top toolbar.
+	> Check the box next to your new feature branch name.
+	> Click OK. Sourcetree will upload your branch to the remote GitHub repository.
+	
+	Step 5: Open the Pull Request on GitHubPull requests are created on the GitHub website, not inside Sourcetree.Open your web browser and navigate to your project's repository on GitHub.
+	> You will usually see a yellow banner at the top that says "You recently pushed branches..." with a green button next to it. Click Compare & pull request.
+	
+	If you don't see it: Click the Pull Requests tab, then click the green New pull request button, and select your feature branch from the dropdown menu.
+	> Write a title and brief description explaining the code updates you made for your teammates.
+	> Click Create pull request.Your teammates will now be notified to review your code and merge it into the main repository.
+	
+	                                                                                                                                                                                                                                                                  
